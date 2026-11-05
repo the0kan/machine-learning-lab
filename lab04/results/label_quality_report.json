@@ -1,0 +1,17 @@
+{
+  "conflicting_duplicate_groups": 5,
+  "duplicate_feature_groups": 54,
+  "manual_review_fields": [
+    "age",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "categorical values and missing markers"
+  ],
+  "manual_review_file": "manual_recheck_50.csv",
+  "method": "Grouped all 14 feature columns and counted groups containing more than one distinct income label.",
+  "rows_in_conflicting_groups": 10,
+  "sample_impossible_value_count": 0,
+  "sample_size": 50
+}

@@ -11,7 +11,8 @@ The repository will contain 11 laboratory assignments and a final project. Each 
 | [Lab 01](lab01/) | Complete | Reproducible environment, baseline models, system measurements, and deployment fit |
 | [Lab 02](lab02/) | Complete | NumPy neural network, gradient checking, hyperparameter comparison, and timing |
 | [Lab 03](lab03/) | Complete | MLP, CNN, and attention accuracy, FLOPs, parameter, and latency trade-offs |
-| Labs 04-11 | Planned | Added as the corresponding lab instructions are released |
+| [Lab 04](lab04/) | Complete | Leakage-free Adult data pipeline, validation, feature engineering, quality audit, and data card |
+| Labs 05-11 | Planned | Added as the corresponding lab instructions are released |
 | [Final project](project/) | Planned | Dataset, model, data card, model card, and system results |
 
 ## Lab 01 at a glance
@@ -134,6 +135,16 @@ python lab03/src/plot_tradeoffs.py
 
 The workflow implements and trains the three required architectures, compares hand-calculated FLOPs with THOP, measures batch-1 and batch-128 CPU latency, and generates the graded trade-off plots. See the [complete Lab 03 report](lab03/report.md) for the measured results and architecture analysis.
 
+## Reproduce Lab 04
+
+Run the complete Adult data-quality workflow from the repository root:
+
+```bash
+python lab04/src/run_pipeline.py --config lab04/config.yaml
+```
+
+The command downloads UCI Adult through OpenML, validates the raw schema, creates the split before cleaning, fits all preprocessing on training data only, compares Logistic Regression with and without two derived features, audits duplicate-label conflicts, saves the fitted transformer, computes a processed-data SHA256, and regenerates the data card. See the [complete Lab 04 report](lab04/report.md) and [data card](lab04/data_card.md).
+
 ## Reproducibility rules
 
 - Random seeds are fixed at 42 for Python, NumPy, and PyTorch.
@@ -151,6 +162,8 @@ The required package list pins both `mlflow==2.14.1` and `pyarrow==16.1.0`, whil
 - [Lab 01 report](lab01/report.md)
 - [Lab 02 report](lab02/report.md)
 - [Lab 03 report](lab03/report.md)
+- [Lab 04 report](lab04/report.md)
+- [Lab 04 data card](lab04/data_card.md)
 - [Pinned dependencies](requirements.txt)
 
 ## Author

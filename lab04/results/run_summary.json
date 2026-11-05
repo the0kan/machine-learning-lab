@@ -1,0 +1,21 @@
+{
+  "metrics": {
+    "with_derived_features": {
+      "accuracy": 0.8580495461680202,
+      "f1": 0.6702599873176919,
+      "transformed_features": 107
+    },
+    "without_derived_features": {
+      "accuracy": 0.8544325394117246,
+      "f1": 0.6613748214002223,
+      "transformed_features": 105
+    }
+  },
+  "processed_sha256": "0a6b07baea79b113a564cf9619bb27cff9e37d0ccdf21f651b4d93b7506fa981",
+  "random_seed": 42,
+  "raw_rows": 48842,
+  "test_rows_untouched": 14653,
+  "train_duplicates_removed": 24,
+  "train_rows_after_duplicate_removal": 34165,
+  "train_rows_before_duplicate_removal": 34189
+}

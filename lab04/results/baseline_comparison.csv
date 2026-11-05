@@ -1,0 +1,3 @@
+variant,accuracy,f1,transformed_features
+without_derived_features,0.8544325394117246,0.6613748214002223,105
+with_derived_features,0.8580495461680202,0.6702599873176919,107

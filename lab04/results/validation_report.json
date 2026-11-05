@@ -1,0 +1,69 @@
+{
+  "columns": 15,
+  "exact_duplicate_rows_in_full_raw_data": 52,
+  "expected_columns": 15,
+  "expected_rows": 48842,
+  "literal_question_mark_counts": {
+    "class": 0,
+    "education": 0,
+    "marital-status": 0,
+    "native-country": 0,
+    "occupation": 0,
+    "race": 0,
+    "relationship": 0,
+    "sex": 0,
+    "workclass": 0
+  },
+  "missing_columns": [],
+  "missing_value_counts": {
+    "native-country": 857,
+    "occupation": 2809,
+    "workclass": 2799
+  },
+  "notes": [
+    "Validation did not remove or modify any row.",
+    "OpenML represents Adult '?' tokens as missing values in the returned frame; both forms are handled by the fitted preprocessing pipeline."
+  ],
+  "range_violations": {
+    "age": {
+      "allowed": [
+        17,
+        90
+      ],
+      "count": 0,
+      "observed_max": 90,
+      "observed_min": 17
+    },
+    "capital-gain": {
+      "allowed": [
+        0,
+        99999
+      ],
+      "count": 0,
+      "observed_max": 99999,
+      "observed_min": 0
+    },
+    "capital-loss": {
+      "allowed": [
+        0,
+        4356
+      ],
+      "count": 0,
+      "observed_max": 4356,
+      "observed_min": 0
+    },
+    "hours-per-week": {
+      "allowed": [
+        1,
+        99
+      ],
+      "count": 0,
+      "observed_max": 99,
+      "observed_min": 1
+    }
+  },
+  "rows": 48842,
+  "status": "pass",
+  "type_violations": {},
+  "unexpected_columns": []
+}

@@ -1,0 +1,61 @@
+dataset:
+  name: adult
+  version: 2
+  expected_rows: 48842
+  expected_columns: 15
+  source_target: class
+  target: income
+
+random_seed: 42
+
+split:
+  test_size: 0.30
+  stratified: true
+
+schema:
+  numeric_columns:
+    - age
+    - fnlwgt
+    - education-num
+    - capital-gain
+    - capital-loss
+    - hours-per-week
+  categorical_columns:
+    - workclass
+    - education
+    - marital-status
+    - occupation
+    - relationship
+    - race
+    - sex
+    - native-country
+  ranges:
+    age: [17, 90]
+    hours-per-week: [1, 99]
+    capital-gain: [0, 99999]
+    capital-loss: [0, 4356]
+
+preprocessing:
+  missing_token: "?"
+  numeric_imputer: median
+  categorical_imputer: most_frequent
+  clip_quantiles: [0.01, 0.99]
+  drop_train_duplicates: true
+
+derived_features:
+  - capital_net
+  - hours_per_age
+
+model:
+  type: LogisticRegression
+  solver: liblinear
+  max_iter: 2000
+  learning_comparison_metric: f1
+
+label_quality:
+  sample_size: 50
+
+paths:
+  data_directory: data/lab04
+  results_directory: lab04/results
+  preprocessor: lab04/results/preprocessor.joblib

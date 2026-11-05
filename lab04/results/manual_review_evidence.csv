@@ -1,0 +1,51 @@
+sample_position,source_row_index,numeric_ranges,categorical_values,education_mapping,missing_policy,manual_status,review_note
+1,7762,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+2,23881,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+3,30507,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+4,28911,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+5,19484,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+6,43031,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+7,28188,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+8,12761,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+9,40834,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+10,27875,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+11,1276,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+12,22608,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+13,36230,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+14,13398,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+15,43536,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+16,18627,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+17,38424,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+18,35505,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+19,2372,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+20,3375,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+21,28331,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+22,46820,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+23,147,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+24,21063,PASS,PASS,PASS,PASS,PASS,Missing values occur only in allowed workclass and occupation fields
+25,20139,PASS,PASS,PASS,PASS,PASS,Missing value occurs only in the allowed native-country field
+26,23288,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+27,18957,PASS,PASS,PASS,PASS,PASS,Missing values occur only in allowed workclass and occupation fields
+28,31256,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+29,29642,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+30,23638,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+31,18067,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+32,879,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+33,7155,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+34,43769,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+35,17697,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+36,21167,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+37,3136,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+38,34254,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+39,17657,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+40,37254,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+41,1422,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+42,32507,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+43,30150,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+44,14172,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+45,32273,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+46,48262,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+47,10007,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+48,47649,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+49,43058,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
+50,708,PASS,PASS,PASS,PASS,PASS,All fields match the UCI Adult data dictionary
