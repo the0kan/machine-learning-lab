@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "batch_size": 32,
+      "epochs": 5,
+      "samples_per_second": 3700.789703339561,
+      "training_seconds": 76.3097659163177,
+      "peak_memory_mb": 638.78125,
+      "final_validation_accuracy": 0.9092,
+      "final_test_accuracy": 0.9072,
+      "mlflow_run_id": "66d9036f92bd48f08f2b6a0feb651469"
+    },
+    {
+      "batch_size": 64,
+      "epochs": 5,
+      "samples_per_second": 4157.378269611468,
+      "training_seconds": 67.89707958232611,
+      "peak_memory_mb": 700.03125,
+      "final_validation_accuracy": 0.9038,
+      "final_test_accuracy": 0.8997,
+      "mlflow_run_id": "fa6d31c3514f4dbf8376724bbc677970"
+    },
+    {
+      "batch_size": 128,
+      "epochs": 5,
+      "samples_per_second": 4528.376623767422,
+      "training_seconds": 62.40590433496982,
+      "peak_memory_mb": 766.046875,
+      "final_validation_accuracy": 0.8968,
+      "final_test_accuracy": 0.8938,
+      "mlflow_run_id": "c258a499856243f5984a07a1232069fc"
+    },
+    {
+      "batch_size": 256,
+      "epochs": 5,
+      "samples_per_second": 4788.505352467258,
+      "training_seconds": 58.91211049910635,
+      "peak_memory_mb": 875.96875,
+      "final_validation_accuracy": 0.8854,
+      "final_test_accuracy": 0.882,
+      "mlflow_run_id": "28928b2f71dd4dc2ac9a09d79efc4966"
+    },
+    {
+      "batch_size": 512,
+      "epochs": 5,
+      "samples_per_second": 5210.164846762308,
+      "training_seconds": 54.07196708396077,
+      "peak_memory_mb": 747.625,
+      "final_validation_accuracy": 0.8702,
+      "final_test_accuracy": 0.8688,
+      "mlflow_run_id": "2a6dffbaa43047198c32d05d55d134fa"
+    }
+  ]
+}

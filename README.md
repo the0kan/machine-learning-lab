@@ -13,7 +13,8 @@ The repository will contain 11 laboratory assignments and a final project. Each 
 | [Lab 03](lab03/) | Complete | MLP, CNN, and attention accuracy, FLOPs, parameter, and latency trade-offs |
 | [Lab 04](lab04/) | Complete | Leakage-free Adult data pipeline, validation, feature engineering, quality audit, and data card |
 | [Lab 05](lab05/) | Complete | Scalar autograd, gradient validation, framework execution, and tensor-layout benchmarks |
-| Labs 06-11 | Planned | Added as the corresponding lab instructions are released |
+| [Lab 06](lab06/) | Complete | Reproducible training, profiling, throughput studies, gradient accumulation, and checkpoint resume |
+| Labs 07-11 | Planned | Added as the corresponding lab instructions are released |
 | [Final project](project/) | Planned | Dataset, model, data card, model card, and system results |
 
 ## Lab 01 at a glance
@@ -156,6 +157,16 @@ python lab05/src/run_all.py
 
 The command verifies the scalar autograd engine against PyTorch and numerical gradients, runs the five-training comparison on `make_moons`, inspects a PyTorch autograd graph, benchmarks eager versus traced execution, and measures contiguous versus non-contiguous tensor behavior. See the [complete Lab 05 report](lab05/report.md).
 
+## Reproduce Lab 06
+
+Run the complete YAML-driven Fashion-MNIST workflow from the repository root:
+
+```bash
+python lab06/src/run_all.py
+```
+
+The resumable command trains the Lab 3 CNN baseline, records a one-epoch profile, evaluates the required worker and batch-size grids, compares six optimizer/scheduler combinations, verifies gradient accumulation, tests checkpoint resume, logs 22 MLflow runs, and regenerates all evidence plots. See the [complete Lab 06 report](lab06/report.md) and [individual project proposal](lab06/project_proposal.md).
+
 ## Reproducibility rules
 
 - Random seeds are fixed at 42 for Python, NumPy, and PyTorch.
@@ -176,6 +187,8 @@ The required package list pins both `mlflow==2.14.1` and `pyarrow==16.1.0`, whil
 - [Lab 04 report](lab04/report.md)
 - [Lab 04 data card](lab04/data_card.md)
 - [Lab 05 report](lab05/report.md)
+- [Lab 06 report](lab06/report.md)
+- [Lab 06 project proposal](lab06/project_proposal.md)
 - [Pinned dependencies](requirements.txt)
 
 ## Author

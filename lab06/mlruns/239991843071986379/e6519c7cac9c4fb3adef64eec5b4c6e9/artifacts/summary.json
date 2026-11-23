@@ -1,0 +1,42 @@
+{
+  "run_name": "resume-interrupted",
+  "start_epoch": 1,
+  "end_epoch": 3,
+  "test_loss": 0.33251586709022524,
+  "test_accuracy": 0.8831,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5295008428573609,
+      "train_accuracy": 0.8131454545454545,
+      "validation_loss": 0.4387720816850662,
+      "validation_accuracy": 0.8472,
+      "learning_rate": 0.001,
+      "epoch_seconds": 12.440966915339231,
+      "samples_per_second": 4547.011145315056,
+      "optimizer_steps": 430
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.35076462007002396,
+      "train_accuracy": 0.8756181818181819,
+      "validation_loss": 0.35450110157728193,
+      "validation_accuracy": 0.8686,
+      "learning_rate": 0.0009330127018922195,
+      "epoch_seconds": 12.777653999626637,
+      "samples_per_second": 4417.561780947965,
+      "optimizer_steps": 430
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.30404033134633845,
+      "train_accuracy": 0.8910545454545454,
+      "validation_loss": 0.33097539567947387,
+      "validation_accuracy": 0.8836,
+      "learning_rate": 0.0007500000000000001,
+      "epoch_seconds": 12.535531166009605,
+      "samples_per_second": 4509.092487739511,
+      "optimizer_steps": 430
+    }
+  ]
+}

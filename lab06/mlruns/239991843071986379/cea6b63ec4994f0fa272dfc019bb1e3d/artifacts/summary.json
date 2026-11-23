@@ -1,0 +1,20 @@
+{
+  "run_name": "worker-study-1",
+  "start_epoch": 1,
+  "end_epoch": 1,
+  "test_loss": 0.4422484892368317,
+  "test_accuracy": 0.8389,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5295008428573609,
+      "train_accuracy": 0.8131454545454545,
+      "validation_loss": 0.4387720816850662,
+      "validation_accuracy": 0.8472,
+      "learning_rate": 0.001,
+      "epoch_seconds": 15.346577041782439,
+      "samples_per_second": 4173.465463075279,
+      "optimizer_steps": 430
+    }
+  ]
+}

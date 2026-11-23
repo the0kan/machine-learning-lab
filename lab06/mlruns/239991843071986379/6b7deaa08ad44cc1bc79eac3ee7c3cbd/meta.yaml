@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/okan/Documents/machine-learning-lab/lab06/mlruns/239991843071986379/6b7deaa08ad44cc1bc79eac3ee7c3cbd/artifacts
+end_time: 1795463485388
+entry_point_name: ''
+experiment_id: '239991843071986379'
+lifecycle_stage: active
+run_id: 6b7deaa08ad44cc1bc79eac3ee7c3cbd
+run_name: baseline
+run_uuid: 6b7deaa08ad44cc1bc79eac3ee7c3cbd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795463419833
+status: 3
+tags: []
+user_id: okan

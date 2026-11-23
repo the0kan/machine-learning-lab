@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/okan/Documents/machine-learning-lab/lab06/mlruns/239991843071986379/c1f6f54e03524fa7a6b24b829f87612d/artifacts
+end_time: 1795470892109
+entry_point_name: ''
+experiment_id: '239991843071986379'
+lifecycle_stage: active
+run_id: c1f6f54e03524fa7a6b24b829f87612d
+run_name: optimizer-adam-cosine
+run_uuid: c1f6f54e03524fa7a6b24b829f87612d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795470760327
+status: 3
+tags: []
+user_id: okan

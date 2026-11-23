@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/okan/Documents/machine-learning-lab/lab06/mlruns/239991843071986379/db84aa2859564269afc46ad724839ef1/artifacts
+end_time: 1795471083064
+entry_point_name: ''
+experiment_id: '239991843071986379'
+lifecycle_stage: active
+run_id: db84aa2859564269afc46ad724839ef1
+run_name: accumulation-physical_batch
+run_uuid: db84aa2859564269afc46ad724839ef1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795471025964
+status: 3
+tags: []
+user_id: okan

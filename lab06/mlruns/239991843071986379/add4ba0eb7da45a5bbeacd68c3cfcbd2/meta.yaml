@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/okan/Documents/machine-learning-lab/lab06/mlruns/239991843071986379/add4ba0eb7da45a5bbeacd68c3cfcbd2/artifacts
+end_time: 1795471152187
+entry_point_name: ''
+experiment_id: '239991843071986379'
+lifecycle_stage: active
+run_id: add4ba0eb7da45a5bbeacd68c3cfcbd2
+run_name: accumulation-gradient_accumulation
+run_uuid: add4ba0eb7da45a5bbeacd68c3cfcbd2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795471083093
+status: 3
+tags: []
+user_id: okan

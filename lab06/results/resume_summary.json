@@ -1,0 +1,21 @@
+{
+  "interrupted_epoch": 3,
+  "resume_start_epoch": 4,
+  "final_epoch": 6,
+  "history_epochs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "resume_boundary_validation_loss_jump": 0.021721858108043668,
+  "max_validation_loss_curve_difference": 0.013743573224544503,
+  "reference_test_accuracy": 0.8938,
+  "resumed_test_accuracy": 0.8949,
+  "interrupted_checkpoint": "lab06/checkpoints/resume-interrupted/last.pt",
+  "reference_mlflow_run_id": "fcd56352189a4d38aad5ae4b6671249c",
+  "interrupted_mlflow_run_id": "e6519c7cac9c4fb3adef64eec5b4c6e9",
+  "resumed_mlflow_run_id": "099c2512efd44362be721877f96d3c08"
+}

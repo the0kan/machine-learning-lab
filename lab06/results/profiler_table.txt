@@ -1,0 +1,55 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------
+                                          ProfilerStep*         0.48%       1.348ms       100.00%     281.190ms      28.119ms            10
+                                         lab06.backward         0.52%       1.449ms        58.94%     165.721ms      16.572ms            10
+autograd::engine::evaluate_function: ConvolutionBack...         0.53%       1.501ms        52.88%     148.706ms       7.435ms            20
+                                   ConvolutionBackward0         0.02%      54.000us        52.35%     147.205ms       7.360ms            20
+                             aten::convolution_backward        50.10%     140.866ms        52.33%     147.151ms       7.358ms            20
+                                          lab06.forward         1.04%       2.928ms        20.02%      56.302ms       5.630ms            10
+                                     lab06.data_loading         0.25%     700.000us        19.17%      53.903ms       5.390ms            10
+enumerate(DataLoader)#_SingleProcessDataLoaderIter._...        15.81%      44.465ms        18.92%      53.203ms       5.320ms            10
+                                           aten::conv2d         0.01%      42.000us        13.66%      38.399ms       1.920ms            20
+                                      aten::convolution         0.06%     165.000us        13.64%      38.357ms       1.918ms            20
+                                     aten::_convolution         0.05%     145.000us        13.58%      38.192ms       1.910ms            20
+                      aten::_nnpack_spatial_convolution        13.52%      38.023ms        13.53%      38.047ms       1.902ms            20
+                                       aten::max_pool2d         0.01%      42.000us         3.04%       8.546ms     427.300us            20
+                          aten::max_pool2d_with_indices         3.02%       8.504ms         3.02%       8.504ms     425.200us            20
+autograd::engine::evaluate_function: MaxPool2DWithIn...         0.41%       1.158ms         2.45%       6.877ms     343.850us            20
+     autograd::engine::evaluate_function: ReluBackward0         1.01%       2.826ms         2.35%       6.597ms     329.850us            20
+                                              aten::sum         1.91%       5.358ms         1.97%       5.548ms       2.159us          2570
+                          MaxPool2DWithIndicesBackward0         0.12%     329.000us         1.93%       5.429ms     271.450us            20
+                 aten::max_pool2d_with_indices_backward         0.36%       1.000ms         1.92%       5.390ms     269.500us            20
+                                             aten::relu         0.06%     171.000us         1.55%       4.353ms     217.650us            20
+                                        aten::clamp_min         1.49%       4.182ms         1.49%       4.182ms     209.100us            20
+                                            aten::fill_         1.45%       4.085ms         1.45%       4.085ms       1.571us          2600
+                                            aten::zero_         0.14%     407.000us         1.43%       4.013ms      57.329us            70
+                                          ReluBackward0         0.02%      67.000us         1.34%       3.771ms     188.550us            20
+                               aten::threshold_backward         1.32%       3.704ms         1.32%       3.704ms     185.200us            20
+                                   lab06.optimizer_step         0.06%     175.000us         1.20%       3.384ms     338.400us            10
+                               Optimizer.step#Adam.step         0.67%       1.894ms         1.14%       3.209ms     320.900us            10
+                                               aten::eq         0.70%       1.964ms         0.93%       2.603ms       2.034us          1280
+                                               aten::to         0.35%     979.000us         0.86%       2.410ms       0.261us          9240
+                                              aten::div         0.72%       2.034ms         0.83%       2.343ms       1.749us          1340
+                                         aten::_to_copy         0.54%       1.531ms         0.57%       1.595ms       0.391us          4080
+                                              aten::any         0.48%       1.359ms         0.48%       1.359ms       1.062us          1280
+                                           aten::linear         0.05%     141.000us         0.48%       1.350ms     135.000us            10
+                                            aten::addmm         0.42%       1.195ms         0.44%       1.242ms     124.200us            10
+    autograd::engine::evaluate_function: AddmmBackward0         0.03%      75.000us         0.38%       1.063ms     106.300us            10
+                                         AddmmBackward0         0.02%      66.000us         0.34%     943.000us      94.300us            10
+                                               aten::mm         0.30%     848.000us         0.30%     848.000us      42.400us            20
+                                           aten::select         0.25%     709.000us         0.26%     743.000us       0.083us          8960
+                                             aten::sqrt         0.20%     563.000us         0.20%     563.000us       9.383us            60
+                               aten::cross_entropy_loss        -0.00%      -8.000us         0.20%     555.000us      55.500us            10
+                     Optimizer.zero_grad#Adam.zero_grad         0.19%     532.000us         0.19%     532.000us      53.200us            10
+                                            aten::stack         0.02%      47.000us         0.19%     522.000us      52.200us            10
+                                              aten::cat         0.16%     446.000us         0.17%     475.000us      47.500us            10
+                                      aten::log_softmax         0.03%      71.000us         0.15%     424.000us      42.400us            10
+autograd::engine::evaluate_function: NllLossBackward...         0.00%       5.000us         0.14%     407.000us      40.700us            10
+                                     aten::_log_softmax         0.14%     397.000us         0.14%     397.000us      39.700us            10
+                                       NllLossBackward0         0.02%      48.000us         0.13%     376.000us      37.600us            10
+autograd::engine::evaluate_function: LogSoftmaxBackw...         0.01%      30.000us         0.13%     370.000us      37.000us            10
+                                aten::nll_loss_backward         0.13%     354.000us         0.13%     354.000us      35.400us            10
+                                             aten::add_         0.10%     279.000us         0.13%     353.000us       0.132us          2680
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------
+Self CPU time total: 281.190ms

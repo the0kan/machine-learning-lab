@@ -1,0 +1,43 @@
+seed: 42
+device: cpu
+
+paths:
+  data_dir: data
+  results_dir: lab06/results
+  checkpoint_dir: lab06/checkpoints
+  mlflow_dir: lab06/mlruns
+
+training:
+  epochs: 5
+  batch_size: 128
+  num_workers: 0
+  learning_rate: 0.001
+  optimizer: adam
+  momentum: 0.9
+  scheduler: cosine
+  accumulation_steps: 1
+
+data:
+  train_size: 55000
+  validation_size: 5000
+
+studies:
+  worker_counts: [0, 1, 2, 4, 8]
+  batch_sizes: [32, 64, 128, 256, 512]
+  schedulers: [step, cosine, plateau]
+  optimizers: [sgd, adam]
+  batch_epochs: 5
+  comparison_epochs: 10
+  resume_epochs: 6
+  interrupt_epoch: 3
+  accumulation_batch_size: 64
+  accumulation_steps: 4
+  reference_batch_size: 256
+
+profiler:
+  wait_steps: 1
+  warmup_steps: 2
+  active_steps: 10
+
+mlflow:
+  experiment_name: lab06-fashion-mnist

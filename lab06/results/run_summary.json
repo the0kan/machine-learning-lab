@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "stages": [
+    "baseline",
+    "profiler",
+    "worker_study",
+    "batch_study",
+    "optimizer_scheduler_study",
+    "accumulation_study",
+    "resume_study",
+    "plots"
+  ],
+  "baseline_test_accuracy": 0.8938,
+  "profiler_shares_percent": {
+    "data_loading": 19.298628763739213,
+    "forward": 20.15753105868032,
+    "backward": 59.33228312627546,
+    "optimizer_step": 1.2115570513050016
+  },
+  "worker_bottleneck": 0,
+  "batch_configurations": 5,
+  "optimizer_scheduler_rows": 60,
+  "effective_accumulation_batch_size": 256,
+  "resume_start_epoch": 4,
+  "resume_final_epoch": 6
+}

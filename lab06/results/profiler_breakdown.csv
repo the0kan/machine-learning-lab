@@ -1,0 +1,5 @@
+category,cpu_time_ms,share_percent
+data_loading,53.903,19.298628763739213
+forward,56.302,20.15753105868032
+backward,165.721,59.33228312627546
+optimizer_step,3.384,1.2115570513050016

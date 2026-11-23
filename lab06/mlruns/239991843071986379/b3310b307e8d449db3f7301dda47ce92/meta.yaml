@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/okan/Documents/machine-learning-lab/lab06/mlruns/239991843071986379/b3310b307e8d449db3f7301dda47ce92/artifacts
+end_time: 1795471025925
+entry_point_name: ''
+experiment_id: '239991843071986379'
+lifecycle_stage: active
+run_id: b3310b307e8d449db3f7301dda47ce92
+run_name: optimizer-adam-plateau
+run_uuid: b3310b307e8d449db3f7301dda47ce92
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795470892140
+status: 3
+tags: []
+user_id: okan

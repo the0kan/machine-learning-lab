@@ -1,0 +1,16 @@
+{
+  "device": "cpu",
+  "epoch_batches": 430,
+  "shares_percent": {
+    "data_loading": 19.298628763739213,
+    "forward": 20.15753105868032,
+    "backward": 59.33228312627546,
+    "optimizer_step": 1.2115570513050016
+  },
+  "cpu_time_ms": {
+    "data_loading": 53.903,
+    "forward": 56.302,
+    "backward": 165.721,
+    "optimizer_step": 3.384
+  }
+}

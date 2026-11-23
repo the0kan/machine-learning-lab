@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "stages": {
+    "baseline": "complete",
+    "profiler": "complete",
+    "worker_study": "complete",
+    "batch_study": "complete",
+    "optimizer_scheduler_study": "complete",
+    "accumulation_study": "complete",
+    "resume_study": "complete",
+    "plots": "complete"
+  }
+}

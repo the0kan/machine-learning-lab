@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/okan/Documents/machine-learning-lab/lab06/mlruns/239991843071986379/cfc94469d4b74e259b410527020e9abc/artifacts
+end_time: 1795470386805
+entry_point_name: ''
+experiment_id: '239991843071986379'
+lifecycle_stage: active
+run_id: cfc94469d4b74e259b410527020e9abc
+run_name: optimizer-sgd-step
+run_uuid: cfc94469d4b74e259b410527020e9abc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795470256725
+status: 3
+tags: []
+user_id: okan

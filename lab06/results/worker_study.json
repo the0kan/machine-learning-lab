@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "num_workers": 0,
+      "epochs": 1,
+      "epoch_seconds": 11.904052625410259,
+      "samples_per_second": 4741.819036233771,
+      "final_validation_accuracy": 0.8472,
+      "final_test_accuracy": 0.8389,
+      "mlflow_run_id": "ede2ed1b29434de48a2c923a87b9f123"
+    },
+    {
+      "num_workers": 1,
+      "epochs": 1,
+      "epoch_seconds": 15.346577041782439,
+      "samples_per_second": 4173.465463075279,
+      "final_validation_accuracy": 0.8472,
+      "final_test_accuracy": 0.8389,
+      "mlflow_run_id": "cea6b63ec4994f0fa272dfc019bb1e3d"
+    },
+    {
+      "num_workers": 2,
+      "epochs": 1,
+      "epoch_seconds": 16.78423879109323,
+      "samples_per_second": 3847.047724290633,
+      "final_validation_accuracy": 0.8472,
+      "final_test_accuracy": 0.8389,
+      "mlflow_run_id": "98ce4038b3f341468aca15009f1ea380"
+    },
+    {
+      "num_workers": 4,
+      "epochs": 1,
+      "epoch_seconds": 20.68693366739899,
+      "samples_per_second": 3063.598494328547,
+      "final_validation_accuracy": 0.8472,
+      "final_test_accuracy": 0.8389,
+      "mlflow_run_id": "49b32db7b9754016aa4d112d2511e0e3"
+    },
+    {
+      "num_workers": 8,
+      "epochs": 1,
+      "epoch_seconds": 28.476871292106807,
+      "samples_per_second": 2218.34096209813,
+      "final_validation_accuracy": 0.8472,
+      "final_test_accuracy": 0.8389,
+      "mlflow_run_id": "eeee9eca009c480084cae97ba4f27f9d"
+    }
+  ],
+  "bottleneck_num_workers": 0
+}
