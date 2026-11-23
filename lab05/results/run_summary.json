@@ -1,0 +1,12 @@
+{
+  "gradient_check_passed": true,
+  "gradient_max_abs_difference": 2.996904946428458e-10,
+  "training_architecture": "2 -> 8 -> 1",
+  "training_runs": 5,
+  "custom_median_training_seconds": 1.351031083613634,
+  "pytorch_median_training_seconds": 0.003926709294319153,
+  "pytorch_training_speedup": 344.0619058732454,
+  "execution_comparison": "eager_vs_torch_jit_trace",
+  "traced_speedup_over_eager": 1.4830209354419104,
+  "non_contiguous_time_ratio": 115.52969759332304
+}

@@ -1,0 +1,26 @@
+{
+  "dataset": "make_moons",
+  "n_samples": 80,
+  "runs": 5,
+  "timing_statistic": "median",
+  "architecture": "2 -> 8 -> 1",
+  "hidden_activation": "relu",
+  "output_activation": "sigmoid",
+  "loss": "binary_cross_entropy",
+  "epochs": 40,
+  "learning_rate": 0.1,
+  "seed": 42,
+  "engines": {
+    "custom_scalar_autograd": {
+      "median_training_seconds": 1.351031083613634,
+      "median_final_loss": 0.4401693904234918,
+      "median_final_accuracy": 0.8625
+    },
+    "pytorch": {
+      "median_training_seconds": 0.003926709294319153,
+      "median_final_loss": 0.4401693904234917,
+      "median_final_accuracy": 0.8625
+    }
+  },
+  "pytorch_speedup_over_custom": 344.0619058732454
+}

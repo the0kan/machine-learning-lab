@@ -1,0 +1,11 @@
+run,engine,architecture,hidden_activation,output_activation,loss,epochs,learning_rate,initial_loss,final_loss,final_accuracy,training_seconds
+1,custom_scalar_autograd,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.661851693783912,0.4401693904234918,0.8375,1.1776591250672936
+1,pytorch,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.6618516937839117,0.4401693904234917,0.8375,0.006101916544139385
+2,custom_scalar_autograd,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.899160403449265,0.467236423872964,0.8625,1.4196229577064514
+2,pytorch,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.8991604034492647,0.46723642387296416,0.8625,0.0040192920714616776
+3,custom_scalar_autograd,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.6698870929510806,0.40845715468622146,0.8625,1.3883284581825137
+3,pytorch,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.6698870929510806,0.40845715468622146,0.8625,0.003558875061571598
+4,custom_scalar_autograd,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.9286107746818918,0.517624208053001,0.8625,1.351031083613634
+4,pytorch,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.9286107746818917,0.5176242080530009,0.8625,0.00360933318734169
+5,custom_scalar_autograd,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.7445546120641787,0.4254686946355474,0.8625,1.349663084372878
+5,pytorch,2 -> 8 -> 1,relu,sigmoid,binary_cross_entropy,40,0.1,0.7445546120641787,0.4254686946355474,0.8625,0.003926709294319153

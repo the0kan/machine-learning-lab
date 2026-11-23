@@ -1,0 +1,39 @@
+{
+  "expression": "((a*b + c)**2).relu().sum()",
+  "inputs": {
+    "a": 1.2,
+    "b": -0.7,
+    "c": 2.0
+  },
+  "epsilon": 1e-06,
+  "custom_output": 1.3456000000000004,
+  "pytorch_output": 1.3456000000000004,
+  "custom_gradients": {
+    "a": -1.624,
+    "b": 2.7840000000000003,
+    "c": 2.3200000000000003
+  },
+  "pytorch_gradients": {
+    "a": -1.624,
+    "b": 2.7840000000000003,
+    "c": 2.3200000000000003
+  },
+  "numerical_gradients": {
+    "a": -1.6239999997003096,
+    "b": 2.7840000000889376,
+    "c": 2.3200000002221444
+  },
+  "custom_vs_pytorch_abs_difference": {
+    "a": 0.0,
+    "b": 0.0,
+    "c": 0.0
+  },
+  "custom_vs_numerical_abs_difference": {
+    "a": 2.996904946428458e-10,
+    "b": 8.893730196746219e-11,
+    "c": 2.2214408090803772e-10
+  },
+  "max_abs_difference": 2.996904946428458e-10,
+  "threshold": 1e-06,
+  "passed": true
+}
