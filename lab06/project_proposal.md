@@ -1,4 +1,6 @@
-# Individual Project Proposal: Compact Mobile Clothing Classifier
+# Individual Project Proposal: HearSafe
+
+## Compact Environmental Sound Alert Assistant
 
 **Student:** Okan Ozkan<br>
 **Student ID:** 79841<br>
@@ -6,31 +8,29 @@
 
 ## Problem
 
-The project will build a compact image classifier that assigns a grayscale clothing image to one of ten Fashion-MNIST categories, including shirts, trousers, shoes, bags, and coats. The intended use is local inference on a mobile or edge CPU where network access may be unavailable and both model storage and response time are limited.
+HearSafe will be a compact environmental sound recognition system designed to support people with hearing difficulties. It will analyze a five-second audio clip and identify an attention-relevant sound such as a siren, car horn, door knock, clock alarm, crying baby, breaking glass, dog, thunderstorm, fireworks, or helicopter. The system will display the predicted sound and confidence score. When confidence is below a validated threshold, it will return `unknown sound` instead of forcing an unreliable alert.
 
 ## Dataset and evaluation
 
-The project will use Fashion-MNIST, which contains 60,000 training images and 10,000 test images. The original training set will be divided reproducibly into 55,000 training samples and 5,000 validation samples using seed 42. The official test set will remain separate until final evaluation. Images will be normalized with the same mean and standard deviation used in Labs 3 and 6.
+The project will use the ESC-50 environmental sound dataset. ESC-50 contains 2,000 labeled five-second recordings in 50 classes and provides five predefined folds. The project will use the ten classes listed above and preserve the official folds for cross-validation. Audio will be converted into log-Mel spectrograms. Time shifting, gain changes, background noise, and limited pitch or speed changes will be applied only to training data.
 
-The main quality metric will be test accuracy. The target is at least **90% test accuracy** while satisfying the deployment constraints below. Validation loss and accuracy will be used for model selection. Model size and median single-image CPU latency will be reported alongside accuracy so that a larger but impractical model is not selected only for a small accuracy gain.
+The primary quality metric will be macro-F1 because every sound class should contribute equally to the score. The target is at least **0.75 macro-F1** across the ten selected classes. Per-class recall, accuracy, and the confusion matrix will also be reported so that weak or frequently confused alerts remain visible.
 
-## Baseline model
+## Model and experiment plan
 
-The starting point will be the two-convolution CNN from Lab 3. It has 20,490 trainable parameters and previously achieved 89.82% test accuracy. Its small parameter count and image-specific inductive bias make it a suitable baseline for an edge classifier. Training will use the reproducible YAML and MLflow pipeline developed in Lab 6.
+The baseline will be a compact two-dimensional CNN trained on log-Mel spectrograms. Five-fold cross-validation will be used to compare results without mixing clips from the same predefined fold. MLflow will record the configuration, fold metrics, model artifacts, and final system measurements. A small demonstration will accept a WAV file and return the predicted sound, confidence, and inference time.
 
 ## Deployment constraints
 
-The exported model must meet both of these limits on the reference CPU environment:
+The final model is intended for CPU execution on a laptop, mobile, or edge-class device. It must satisfy both limits below:
 
-- median batch-one inference latency no greater than **50 ms** after warm-up;
-- serialized model size no greater than **5 MB**.
+- serialized model size no greater than **5 MB**;
+- median preprocessing and batch-one inference latency no greater than **50 ms** after warm-up, excluding the five-second audio recording period.
 
-Measurements will include the Python, PyTorch, operating-system, and processor versions. Latency will be measured with repeated timed inference inside `torch.inference_mode()` after warm-up calls.
+Latency will be measured over repeated runs and reported with the Python, PyTorch, operating-system, and processor versions.
 
-## Planned optimization
+## Planned optimization and success criteria
 
-The primary optimization will be **post-training quantization**. A quantized model will be compared with the floating-point baseline using model size, CPU latency, and test accuracy. If the selected convolution operations are not supported effectively by the available quantization backend, structured channel pruning will be evaluated as the fallback. Any pruning experiment will include short fine-tuning before final measurement.
+The primary optimization will be **post-training static quantization** using representative training-fold samples for calibration. The floating-point and quantized models will be compared using macro-F1, per-class recall, model size, and CPU latency. Quantization-aware training will be considered only if post-training quantization causes a large quality loss.
 
-## Success criteria
-
-The project succeeds if the final model reaches at least 90% test accuracy, remains within 1 percentage point of the best validated floating-point model after optimization, stays below 5 MB, and produces a median batch-one CPU latency below 50 ms. The final submission will include the training configuration, MLflow runs, saved model, latency and size measurements, and a short model card describing limitations.
+The project succeeds if the optimized model reaches at least 0.75 macro-F1, remains within three percentage points of the floating-point baseline, stays below 5 MB, and completes preprocessing plus inference within 50 ms. The final submission will include the reproducible training configuration, MLflow runs, fold-level results, optimized model, latency and size measurements, demonstration, and model card.
