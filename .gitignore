@@ -3,3 +3,5 @@ data/
 __pycache__/
 *.pyc
 .DS_Store
+lab07/checkpoints/
+lab07/results/models/

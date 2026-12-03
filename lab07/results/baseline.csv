@@ -1,0 +1,2 @@
+model,test_accuracy,test_loss,parameters,macs,dense_bytes,latency_ms
+teacher_baseline,0.9229,0.22192627670764922,997434,30031776,3993526,0.49795815721154213

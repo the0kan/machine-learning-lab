@@ -14,7 +14,8 @@ The repository will contain 11 laboratory assignments and a final project. Each 
 | [Lab 04](lab04/) | Complete | Leakage-free Adult data pipeline, validation, feature engineering, quality audit, and data card |
 | [Lab 05](lab05/) | Complete | Scalar autograd, gradient validation, framework execution, and tensor-layout benchmarks |
 | [Lab 06](lab06/) | Complete | Reproducible training, profiling, throughput studies, gradient accumulation, and checkpoint resume |
-| Labs 07-11 | Planned | Added as the corresponding lab instructions are released |
+| [Lab 07](lab07/) | Complete | Unstructured and structured pruning, storage and latency analysis, and knowledge distillation |
+| Labs 08-11 | Planned | Added as the corresponding lab instructions are released |
 | [Final project](project/) | Planned | Dataset, model, data card, model card, and system results |
 
 ## Lab 01 at a glance
@@ -167,6 +168,16 @@ python lab06/src/run_all.py
 
 The resumable command trains the Lab 3 CNN baseline, records a one-epoch profile, evaluates the required worker and batch-size grids, compares six optimizer/scheduler combinations, verifies gradient accumulation, tests checkpoint resume, logs 22 MLflow runs, and regenerates all evidence plots. See the [complete Lab 06 report](lab06/report.md) and [individual project proposal](lab06/project_proposal.md).
 
+## Reproduce Lab 07
+
+Run the complete YAML-driven compression workflow from the repository root:
+
+```bash
+python -m lab07.src.run_all
+```
+
+The resumable command trains the approximately one-million-parameter Fashion-MNIST teacher, evaluates global and layer-wise fixed magnitude masks at six sparsity levels, physically removes low-L2 convolution filters at three levels, compares a plain compact student with a distilled student, and regenerates the graded CSV and plot evidence. Checkpoints and serialized model copies are local reproducibility artifacts and are excluded from Git. See the [complete Lab 07 report](lab07/report.md).
+
 ## Reproducibility rules
 
 - Random seeds are fixed at 42 for Python, NumPy, and PyTorch.
@@ -189,6 +200,7 @@ The required package list pins both `mlflow==2.14.1` and `pyarrow==16.1.0`, whil
 - [Lab 05 report](lab05/report.md)
 - [Lab 06 report](lab06/report.md)
 - [Lab 06 project proposal](lab06/project_proposal.md)
+- [Lab 07 report](lab07/report.md)
 - [Pinned dependencies](requirements.txt)
 
 ## Author

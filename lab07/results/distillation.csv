@@ -1,0 +1,3 @@
+training,temperature,alpha,best_epoch,best_validation_accuracy,test_accuracy,test_loss,parameters,macs,dense_bytes,sparse_bytes,latency_ms
+plain,0.0,1.0,9,0.9238,0.9186,0.22993165291547776,94298,6510656,381024,381024,0.6177704781293869
+distilled,4.0,0.5,8,0.9214,0.9158,0.2314340871334076,94298,6510656,381144,381144,0.4740208387374878

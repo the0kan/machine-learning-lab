@@ -1,0 +1,6 @@
+model,data_pillar,test_accuracy,parameters,weight_sparsity,macs,latency_ms,energy_iterations,estimated_energy_kwh,energy_method
+teacher,accuracy reference,0.9229,997434,0.0,30031776,0.5446667782962322,5000,1.229015851082901e-05,elapsed time x assumed 15 W CPU power
+global_75,unstructured weight compression,0.9255,997434,0.75,30031776,0.36806147545576096,5000,1.0064864760109534e-05,elapsed time x assumed 15 W CPU power
+structured_50,physical compute reduction,0.926,476474,0.0,7791264,0.23535359650850296,5000,7.1464532947478194e-06,elapsed time x assumed 15 W CPU power
+student_plain,compact model,0.9186,94298,0.0,6510656,0.29206182807683945,5000,7.793421181850135e-06,elapsed time x assumed 15 W CPU power
+student_distilled,compact model plus teacher knowledge,0.9158,94298,0.0,6510656,0.27881236746907234,5000,6.789717706851661e-06,elapsed time x assumed 15 W CPU power
