@@ -1,0 +1,11 @@
+{
+  "latency_ms": 1.0190200991928577,
+  "maximum_absolute_error": 6.198883056640625e-06,
+  "opset": 17,
+  "output_shape": [
+    8,
+    10
+  ],
+  "provider": "CPUExecutionProvider",
+  "size_bytes": 3991523
+}

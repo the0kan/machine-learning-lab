@@ -15,7 +15,8 @@ The repository will contain 11 laboratory assignments and a final project. Each 
 | [Lab 05](lab05/) | Complete | Scalar autograd, gradient validation, framework execution, and tensor-layout benchmarks |
 | [Lab 06](lab06/) | Complete | Reproducible training, profiling, throughput studies, gradient accumulation, and checkpoint resume |
 | [Lab 07](lab07/) | Complete | Unstructured and structured pruning, storage and latency analysis, and knowledge distillation |
-| Labs 08-11 | Planned | Added as the corresponding lab instructions are released |
+| [Lab 08](lab08/) | In progress | Quantization and ONNX evidence complete; individual-project baseline awaits instructor approval |
+| Labs 09-11 | Planned | Added as the corresponding lab instructions are released |
 | [Final project](project/) | Planned | Dataset, model, data card, model card, and system results |
 
 ## Lab 01 at a glance
@@ -178,6 +179,16 @@ python -m lab07.src.run_all
 
 The resumable command trains the approximately one-million-parameter Fashion-MNIST teacher, evaluates global and layer-wise fixed magnitude masks at six sparsity levels, physically removes low-L2 convolution filters at three levels, compares a plain compact student with a distilled student, and regenerates the graded CSV and plot evidence. Checkpoints and serialized model copies are local reproducibility artifacts and are excluded from Git. See the [complete Lab 07 report](lab07/report.md).
 
+## Reproduce Lab 08
+
+Lab 8 reuses the locally generated Lab 7 checkpoints. Run the quantization and export workflow from the repository root:
+
+```bash
+python -m lab08.src.run_all
+```
+
+The command performs manual tensor quantization analysis at 8, 4, and 2 bits, calibrates static INT8 models on 500 deterministic training images, benchmarks the seven required variants, exports the float baseline to ONNX, validates numerical agreement, and regenerates the two deployment trade-off plots. See the [Lab 08 report](lab08/report.md). The separate HearSafe project baseline milestone remains gated on instructor approval.
+
 ## Reproducibility rules
 
 - Random seeds are fixed at 42 for Python, NumPy, and PyTorch.
@@ -201,6 +212,7 @@ The required package list pins both `mlflow==2.14.1` and `pyarrow==16.1.0`, whil
 - [Lab 06 report](lab06/report.md)
 - [Lab 06 project proposal](lab06/project_proposal.md)
 - [Lab 07 report](lab07/report.md)
+- [Lab 08 report](lab08/report.md)
 - [Pinned dependencies](requirements.txt)
 
 ## Author

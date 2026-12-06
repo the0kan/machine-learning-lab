@@ -1,0 +1,14 @@
+{
+  "backend": "qnnpack",
+  "calibration_images": 500,
+  "machine": "arm64",
+  "manual_bits": [
+    8,
+    4,
+    2
+  ],
+  "onnx_tolerance": 0.0001,
+  "python": "3.11.8",
+  "seed": 42,
+  "torch": "2.3.1"
+}
