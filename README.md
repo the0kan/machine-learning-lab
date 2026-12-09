@@ -167,7 +167,7 @@ Run the complete YAML-driven Fashion-MNIST workflow from the repository root:
 python lab06/src/run_all.py
 ```
 
-The resumable command trains the Lab 3 CNN baseline, records a one-epoch profile, evaluates the required worker and batch-size grids, compares six optimizer/scheduler combinations, verifies gradient accumulation, tests checkpoint resume, logs 22 MLflow runs, and regenerates all evidence plots. See the [complete Lab 06 report](lab06/report.md) and [individual project proposal](lab06/project_proposal.md).
+The resumable command trains the Lab 3 CNN baseline, records a one-epoch profile, evaluates the required worker and batch-size grids, compares six optimizer/scheduler combinations, verifies gradient accumulation, tests checkpoint resume, logs 22 MLflow runs, and regenerates all evidence plots. See the [complete Lab 06 report](lab06/report.md), [individual project proposal](lab06/project_proposal.md), and [one-page proposal PDF](lab06/OzkanOkan_79841_MachineLearning_IndividualProjectProposal.pdf).
 
 ## Reproduce Lab 07
 
@@ -211,6 +211,7 @@ The required package list pins both `mlflow==2.14.1` and `pyarrow==16.1.0`, whil
 - [Lab 05 report](lab05/report.md)
 - [Lab 06 report](lab06/report.md)
 - [Lab 06 project proposal](lab06/project_proposal.md)
+- [Lab 06 one-page proposal PDF](lab06/OzkanOkan_79841_MachineLearning_IndividualProjectProposal.pdf)
 - [Lab 07 report](lab07/report.md)
 - [Lab 08 report](lab08/report.md)
 - [Pinned dependencies](requirements.txt)

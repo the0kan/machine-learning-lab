@@ -95,6 +95,6 @@ The main graded evidence is stored in:
 - `results/accumulation_summary.csv`, `accumulation_history.csv`, and `accumulation_comparison.png`;
 - `results/resume_summary.json`, `resume_comparison.csv`, and `resume_comparison.png`;
 - `mlruns/` for the 22 recorded MLflow runs and `checkpoints/` for saved checkpoints;
-- `project_proposal.md` for the individual project proposal. Instructor approval is still pending.
+- `project_proposal.md` and `OzkanOkan_79841_MachineLearning_IndividualProjectProposal.pdf` for the individual project proposal.
 
 Measurements were collected on macOS arm64 with Python 3.11.8, PyTorch 2.3.1, and CPU execution.
