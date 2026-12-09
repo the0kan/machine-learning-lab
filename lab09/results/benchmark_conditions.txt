@@ -1,0 +1,10 @@
+Final benchmark conditions
+Date: 2026-12-09
+Power source: AC Power
+Battery state immediately before launch: 80%; AC attached
+Device: MacBook Pro (Mac16,7)
+Chip: Apple M4 Pro, 14 CPU cores (10 performance, 4 efficiency)
+Memory: 24 GB
+Benchmark process: CPU only, one terminal session, no deliberate high-load background task
+
+Power evidence was read with `pmset -g batt` immediately before the final workflow.

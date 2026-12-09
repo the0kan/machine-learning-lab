@@ -16,7 +16,8 @@ The repository will contain 11 laboratory assignments and a final project. Each 
 | [Lab 06](lab06/) | Complete | Reproducible training, profiling, throughput studies, gradient accumulation, and checkpoint resume |
 | [Lab 07](lab07/) | Complete | Unstructured and structured pruning, storage and latency analysis, and knowledge distillation |
 | [Lab 08](lab08/) | In progress | Quantization and ONNX evidence complete; individual-project baseline awaits instructor approval |
-| Labs 09-11 | Planned | Added as the corresponding lab instructions are released |
+| [Lab 09](lab09/) | Complete | Controlled latency, throughput, CPU scaling, roofline, energy, and runtime benchmarks |
+| Labs 10-11 | Planned | Added as the corresponding lab instructions are released |
 | [Final project](project/) | Planned | Dataset, model, data card, model card, and system results |
 
 ## Lab 01 at a glance
@@ -189,6 +190,16 @@ python -m lab08.src.run_all
 
 The command performs manual tensor quantization analysis at 8, 4, and 2 bits, calibrates static INT8 models on 500 deterministic training images, benchmarks the seven required variants, exports the float baseline to ONNX, validates numerical agreement, and regenerates the two deployment trade-off plots. See the [Lab 08 report](lab08/report.md). The separate HearSafe project baseline milestone remains gated on instructor approval.
 
+## Reproduce Lab 09
+
+Review the written [benchmark protocol](lab09/protocol.md), connect the laptop to AC power, and run:
+
+```bash
+python -m lab09.src.run_all
+```
+
+The command reuses the Lab 8 FP32 Fashion-MNIST CNN and ONNX graph, records latency percentiles and cold-start behavior, measures batch throughput and CPU thread scaling, runs the roofline-style workloads, estimates training and inference energy with CodeCarbon, compares PyTorch with ONNX Runtime, and regenerates all evidence plots. See the [complete Lab 09 report](lab09/report.md).
+
 ## Reproducibility rules
 
 - Random seeds are fixed at 42 for Python, NumPy, and PyTorch.
@@ -214,6 +225,8 @@ The required package list pins both `mlflow==2.14.1` and `pyarrow==16.1.0`, whil
 - [Lab 06 one-page proposal PDF](lab06/OzkanOkan_79841_MachineLearning_IndividualProjectProposal.pdf)
 - [Lab 07 report](lab07/report.md)
 - [Lab 08 report](lab08/report.md)
+- [Lab 09 report](lab09/report.md)
+- [Lab 09 benchmark protocol](lab09/protocol.md)
 - [Pinned dependencies](requirements.txt)
 
 ## Author

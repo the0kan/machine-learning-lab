@@ -1,0 +1,9 @@
+{
+  "difference_exceeds_run_to_run_variation": true,
+  "faster_runtime": "onnxruntime",
+  "median_difference_ms": 0.3436044789850712,
+  "onnx_median_ms": 0.1533753238618374,
+  "provider": "CPUExecutionProvider",
+  "pytorch_median_ms": 0.49697980284690857,
+  "variation_threshold_ms": 0.24693068249374242
+}

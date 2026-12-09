@@ -3,5 +3,7 @@ data/
 __pycache__/
 *.pyc
 .DS_Store
+.coverage
 lab07/checkpoints/
 lab07/results/models/
+lab09/artifacts/energy_training_checkpoint.pt

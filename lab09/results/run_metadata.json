@@ -1,0 +1,15 @@
+{
+  "codecarbon_default_cpu_power_watts": 30,
+  "cpu_fp32_peak_note": "Apple does not publish an official CPU FP32 FLOP peak for M4 Pro; the roofline uses the maximum measured matmul throughput as an empirical compute ceiling.",
+  "logical_cpu_count": 14,
+  "machine": "arm64",
+  "physical_cpu_count": 14,
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "published_bandwidth_source": "https://support.apple.com/en-il/121553",
+  "published_memory_bandwidth_gbps": 273.0,
+  "python": "3.11.8",
+  "seed": 42,
+  "timed_runs": 100,
+  "torch": "2.3.1",
+  "warmup_runs": 10
+}

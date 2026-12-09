@@ -1,0 +1,20 @@
+seed: 42
+warmup_runs: 10
+timed_runs: 100
+batch_sizes: [1, 2, 4, 8, 16, 32, 64, 128]
+thread_counts: [1, 2, 4, 8, 14]
+matrix_sizes: [128, 256, 512, 1024, 2048]
+thread_batch_size: 128
+published_memory_bandwidth_gbps: 273.0
+roofline_warmup_runs: 3
+roofline_timed_runs: 10
+energy_training_epochs: 1
+energy_inference_passes: 1
+codecarbon_country_iso_code: POL
+codecarbon_default_cpu_power_watts: 30
+
+paths:
+  results_dir: lab09/results
+  artifacts_dir: lab09/artifacts
+  baseline_state: lab08/artifacts/baseline.pt
+  onnx_model: lab08/artifacts/baseline.onnx
