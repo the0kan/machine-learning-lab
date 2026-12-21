@@ -4,6 +4,8 @@ Coursework repository for a machine learning systems laboratory. The work focuse
 
 The repository will contain 11 laboratory assignments and a final project. Each lab keeps its implementation, generated evidence, and report together.
 
+[Open HearSafe](https://the0kan.github.io/machine-learning-lab/) · [Individual project report](project/report/HearSafe_Final_Report.md) · [Lab 10 evidence](lab10/report.md)
+
 ## Progress
 
 | Work | Status | Focus |
@@ -15,10 +17,11 @@ The repository will contain 11 laboratory assignments and a final project. Each 
 | [Lab 05](lab05/) | Complete | Scalar autograd, gradient validation, framework execution, and tensor-layout benchmarks |
 | [Lab 06](lab06/) | Complete | Reproducible training, profiling, throughput studies, gradient accumulation, and checkpoint resume |
 | [Lab 07](lab07/) | Complete | Unstructured and structured pruning, storage and latency analysis, and knowledge distillation |
-| [Lab 08](lab08/) | In progress | Quantization and ONNX evidence complete; individual-project baseline awaits instructor approval |
+| [Lab 08](lab08/) | Complete | Quantization, ONNX export and individual project baseline |
 | [Lab 09](lab09/) | Complete | Controlled latency, throughput, CPU scaling, roofline, energy, and runtime benchmarks |
-| Labs 10-11 | Planned | Added as the corresponding lab instructions are released |
-| [Final project](project/) | Planned | Dataset, model, data card, model card, and system results |
+| [Lab 10](lab10/report.md) | Complete | FastAPI, Docker, regression tests, CI, load testing and drift monitoring |
+| Lab 11 | Planned | Awaiting lab instructions |
+| [HearSafe](project/) | [Live demo](https://the0kan.github.io/machine-learning-lab/) | On-device audio classification across 50 categories |
 
 ## Lab 01 at a glance
 
@@ -188,7 +191,7 @@ Lab 8 reuses the locally generated Lab 7 checkpoints. Run the quantization and e
 python -m lab08.src.run_all
 ```
 
-The command performs manual tensor quantization analysis at 8, 4, and 2 bits, calibrates static INT8 models on 500 deterministic training images, benchmarks the seven required variants, exports the float baseline to ONNX, validates numerical agreement, and regenerates the two deployment trade-off plots. See the [Lab 08 report](lab08/report.md). The separate HearSafe project baseline milestone remains gated on instructor approval.
+The command performs manual tensor quantization analysis at 8, 4, and 2 bits, calibrates static INT8 models on 500 deterministic training images, benchmarks the seven required variants, exports the float baseline to ONNX, validates numerical agreement, and regenerates the two deployment trade-off plots. See the [Lab 08 report](lab08/report.md). The separate HearSafe project baseline is documented in the [project report](project/report/HearSafe_Final_Report.md).
 
 ## Reproduce Lab 09
 
