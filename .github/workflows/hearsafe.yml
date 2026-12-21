@@ -10,19 +10,19 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
       - run: npm install --prefix tmp/web --ignore-scripts onnxruntime-web@1.20.1 playwright@1.56.1
       - run: python3 project/web/build.py tmp/web/node_modules
-      - run: tmp/web/node_modules/.bin/playwright install --with-deps chromium
+      - run: google-chrome --version
       - name: Run real inference in Chromium
         run: |
           python3 -m http.server 8812 --bind 127.0.0.1 --directory tmp/pages &
-          NODE_PATH="$PWD/tmp/web/node_modules" node project/web/smoke.cjs
+          CHROME_BIN="$(which google-chrome)" NODE_PATH="$PWD/tmp/web/node_modules" node project/web/smoke.cjs
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with:
@@ -30,7 +30,7 @@ jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: verify
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write
