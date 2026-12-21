@@ -1,0 +1,42 @@
+name: Publish HearSafe
+on:
+  push:
+    branches: [main]
+    paths: ['project/**', '.github/workflows/hearsafe.yml']
+  pull_request:
+    paths: ['project/**', '.github/workflows/hearsafe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --prefix tmp/web --ignore-scripts onnxruntime-web@1.20.1 playwright@1.56.1
+      - run: python3 project/web/build.py tmp/web/node_modules
+      - run: tmp/web/node_modules/.bin/playwright install --with-deps chromium
+      - name: Run real inference in Chromium
+        run: |
+          python3 -m http.server 8812 --bind 127.0.0.1 --directory tmp/pages &
+          NODE_PATH="$PWD/tmp/web/node_modules" node project/web/smoke.cjs
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: tmp/pages
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

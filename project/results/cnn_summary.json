@@ -1,0 +1,8 @@
+{
+  "accuracy_mean": 0.6826271186440678,
+  "accuracy_population_std": 0.03726405231511976,
+  "estimated_fp32_tensor_bytes": 369952,
+  "macro_f1_mean": 0.6149483771153589,
+  "macro_f1_population_std": 0.04346003794487959,
+  "parameter_count": 92258
+}

@@ -1,0 +1,14 @@
+{
+  "auroc": 0.6670656779661017,
+  "balanced_accuracy": 0.6773305084745763,
+  "deployment_threshold": 0.5718790292739868,
+  "known_coverage": 0.6796610169491526,
+  "known_coverage_at_deployment_threshold": 0.5033898305084745,
+  "known_examples": 2360,
+  "note": "The threshold is calibrated on one explicit held-out category and does not guarantee rejection of every unseen sound.",
+  "threshold": 0.426583856344223,
+  "unknown_examples": 40,
+  "unknown_rejection_at_deployment_threshold": 0.775,
+  "unknown_rejection_rate": 0.675,
+  "unknown_source": "excluded ESC-50 insects category"
+}

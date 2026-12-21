@@ -4,6 +4,10 @@ __pycache__/
 *.pyc
 .DS_Store
 .coverage
+tmp/
 lab07/checkpoints/
 lab07/results/models/
 lab09/artifacts/energy_training_checkpoint.pt
+project/cache/
+project/artifacts/
+project/results/logmel_summary_features.npz

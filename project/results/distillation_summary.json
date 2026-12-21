@@ -1,0 +1,12 @@
+{
+  "distillation_improved_fold": true,
+  "distilled_student_best_epoch": 22,
+  "distilled_student_macro_f1": 0.6338511919064619,
+  "standard_student_macro_f1": 0.5816458865628472,
+  "student_parameters": 92258,
+  "supervised_loss_weight": 0.65,
+  "teacher_macro_f1": 0.6504734192013099,
+  "teacher_parameters": 361618,
+  "temperature": 3.0,
+  "validation_fold": 1
+}

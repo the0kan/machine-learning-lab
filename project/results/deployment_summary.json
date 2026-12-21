@@ -1,0 +1,109 @@
+{
+  "classes": [
+    "airplane",
+    "breathing",
+    "brushing_teeth",
+    "can_opening",
+    "car_horn",
+    "cat",
+    "chainsaw",
+    "chirping_birds",
+    "church_bells",
+    "clapping",
+    "clock_alarm",
+    "clock_tick",
+    "coughing",
+    "cow",
+    "crackling_fire",
+    "crickets",
+    "crow",
+    "crying_baby",
+    "dog",
+    "door_wood_creaks",
+    "door_wood_knock",
+    "drinking_sipping",
+    "engine",
+    "fireworks",
+    "footsteps",
+    "frog",
+    "glass_breaking",
+    "hand_saw",
+    "helicopter",
+    "hen",
+    "keyboard_typing",
+    "laughing",
+    "mouse_click",
+    "pig",
+    "pouring_water",
+    "rain",
+    "rooster",
+    "sea_waves",
+    "sheep",
+    "siren",
+    "sneezing",
+    "snoring",
+    "speech",
+    "thunderstorm",
+    "toilet_flush",
+    "train",
+    "vacuum_cleaner",
+    "washing_machine",
+    "water_drops",
+    "wind"
+  ],
+  "confidence_thresholds": {
+    "fp32": {
+      "coverage": 0.5033898305084745,
+      "selective_accuracy": 0.8888888888888888,
+      "target_accuracy": 0.9,
+      "target_met": false,
+      "threshold": 0.5718790292739868
+    },
+    "int8": {
+      "coverage": 0.5004237288135593,
+      "selective_accuracy": 0.890770533446232,
+      "target_accuracy": 0.9,
+      "target_met": false,
+      "threshold": 0.5765470862388611
+    }
+  },
+  "fp32": {
+    "accuracy_mean": 0.6826271186440678,
+    "artifact": "project/artifacts/hearsafe_fp32_fold_1.ts",
+    "latency": {
+      "model_median_ms": 1.2995835,
+      "model_p95_ms": 1.8739377999999998,
+      "preprocessing_and_model_median_ms": 1.9871455,
+      "preprocessing_and_model_p95_ms": 2.79344135
+    },
+    "macro_f1_mean": 0.6149483771153589,
+    "macro_f1_population_std": 0.04346003794487959,
+    "serialized_size_bytes": 376916,
+    "torchscript_size_bytes": 406308
+  },
+  "int8": {
+    "accuracy_mean": 0.6754237288135594,
+    "artifact": "project/artifacts/hearsafe_int8_fold_1.ts",
+    "latency": {
+      "model_median_ms": 1.398708,
+      "model_p95_ms": 1.80109585,
+      "preprocessing_and_model_median_ms": 2.282521,
+      "preprocessing_and_model_p95_ms": 3.12623125
+    },
+    "macro_f1_mean": 0.6057583691357271,
+    "macro_f1_population_std": 0.03879334815247784,
+    "serialized_size_bytes": 100308,
+    "torchscript_size_bytes": 134368
+  },
+  "int8_gates": {
+    "macro_f1_at_least_0_75": false,
+    "pipeline_median_at_most_50_ms": true,
+    "quality_drop_at_most_0_03": true,
+    "size_at_most_5_mib": true
+  },
+  "int8_improves_size_or_model_latency": true,
+  "quality_drop_fp32_minus_int8": 0.009190007979631765,
+  "recommended_model": "fp32",
+  "representative_fold": 1,
+  "threshold_note": "Thresholds are development settings selected on aggregated out-of-fold validation predictions; selective accuracy is descriptive, not an independent test estimate."
+}

@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.7182203389830508,
+  "backbone": "MobileNetV3-Small ImageNet-1K",
+  "backbone_parameters": 927008,
+  "backbone_trainable": 0,
+  "classifier_trainable_parameters": 28850,
+  "embedding_dimension": 576,
+  "macro_f1": 0.6669337111117296,
+  "protocol": "frozen pretrained backbone with balanced linear classifier",
+  "validation_fold": 1
+}
