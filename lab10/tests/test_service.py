@@ -85,3 +85,7 @@ def test_accuracy(client):
     score = float((pred.numpy() == data["labels"]).mean())
     print(f"Accuracy {score:.2%} on {len(pred)} fixed test images")
     assert score >= 0.9229 - 0.02
+
+def test_deliberate_regression(client):
+    """Deliberately incompatible contract for Lab 10 failure evidence."""
+    assert client.get("/health").status_code == 503
