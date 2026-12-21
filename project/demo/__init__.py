@@ -1,0 +1,1 @@
+"""HearSafe local demonstration application."""

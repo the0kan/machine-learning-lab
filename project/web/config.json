@@ -1,0 +1,478 @@
+{
+  "classes": [
+    "airplane",
+    "breathing",
+    "brushing_teeth",
+    "can_opening",
+    "car_horn",
+    "cat",
+    "chainsaw",
+    "chirping_birds",
+    "church_bells",
+    "clapping",
+    "clock_alarm",
+    "clock_tick",
+    "coughing",
+    "cow",
+    "crackling_fire",
+    "crickets",
+    "crow",
+    "crying_baby",
+    "dog",
+    "door_wood_creaks",
+    "door_wood_knock",
+    "drinking_sipping",
+    "engine",
+    "fireworks",
+    "footsteps",
+    "frog",
+    "glass_breaking",
+    "hand_saw",
+    "helicopter",
+    "hen",
+    "keyboard_typing",
+    "laughing",
+    "mouse_click",
+    "pig",
+    "pouring_water",
+    "rain",
+    "rooster",
+    "sea_waves",
+    "sheep",
+    "siren",
+    "sneezing",
+    "snoring",
+    "speech",
+    "thunderstorm",
+    "toilet_flush",
+    "train",
+    "vacuum_cleaner",
+    "washing_machine",
+    "water_drops",
+    "wind"
+  ],
+  "threshold": 0.426583856344223,
+  "boost": {
+    "coughing": 0.15,
+    "sneezing": 0.15,
+    "laughing": 0.08,
+    "glass_breaking": 0.08
+  },
+  "indices": {
+    "airplane": [
+      329,
+      334
+    ],
+    "breathing": [
+      36
+    ],
+    "brushing_teeth": [
+      369,
+      370
+    ],
+    "car_horn": [
+      302
+    ],
+    "cat": [
+      76,
+      78
+    ],
+    "chainsaw": [
+      341
+    ],
+    "chirping_birds": [
+      107,
+      108
+    ],
+    "church_bells": [
+      196
+    ],
+    "clapping": [
+      58
+    ],
+    "clock_alarm": [
+      389
+    ],
+    "clock_tick": [
+      401,
+      402
+    ],
+    "coughing": [
+      42,
+      43
+    ],
+    "cow": [
+      85,
+      86
+    ],
+    "crackling_fire": [
+      293,
+      292
+    ],
+    "crickets": [
+      122
+    ],
+    "crow": [
+      113
+    ],
+    "crying_baby": [
+      20
+    ],
+    "dog": [
+      69,
+      70
+    ],
+    "door_wood_creaks": [
+      480
+    ],
+    "door_wood_knock": [
+      353
+    ],
+    "engine": [
+      337
+    ],
+    "fireworks": [
+      426,
+      427
+    ],
+    "footsteps": [
+      48
+    ],
+    "frog": [
+      127
+    ],
+    "glass_breaking": [
+      435,
+      437
+    ],
+    "hand_saw": [
+      415
+    ],
+    "helicopter": [
+      333
+    ],
+    "hen": [
+      94,
+      95
+    ],
+    "keyboard_typing": [
+      378
+    ],
+    "laughing": [
+      13,
+      17,
+      14
+    ],
+    "pig": [
+      88,
+      89
+    ],
+    "pouring_water": [
+      443
+    ],
+    "rain": [
+      283,
+      285
+    ],
+    "rooster": [
+      96
+    ],
+    "sea_waves": [
+      289
+    ],
+    "sheep": [
+      92,
+      91
+    ],
+    "siren": [
+      390,
+      317,
+      318
+    ],
+    "sneezing": [
+      44
+    ],
+    "snoring": [
+      38
+    ],
+    "speech": [
+      0,
+      2,
+      3
+    ],
+    "thunderstorm": [
+      280,
+      281
+    ],
+    "toilet_flush": [
+      368
+    ],
+    "train": [
+      323,
+      326
+    ],
+    "vacuum_cleaner": [
+      371
+    ],
+    "water_drops": [
+      442,
+      284
+    ],
+    "wind": [
+      277,
+      279
+    ]
+  },
+  "catalog": {
+    "airplane": [
+      0.625,
+      0.675,
+      true
+    ],
+    "breathing": [
+      0.375,
+      0.6,
+      true
+    ],
+    "brushing_teeth": [
+      0.725,
+      0.675,
+      true
+    ],
+    "can_opening": [
+      0.775,
+      0.725,
+      true
+    ],
+    "car_horn": [
+      0.5,
+      0.6,
+      true
+    ],
+    "cat": [
+      0.475,
+      0.825,
+      true
+    ],
+    "chainsaw": [
+      0.675,
+      0.825,
+      true
+    ],
+    "chirping_birds": [
+      0.675,
+      0.925,
+      true
+    ],
+    "church_bells": [
+      0.8,
+      0.925,
+      true
+    ],
+    "clapping": [
+      0.7,
+      0.725,
+      true
+    ],
+    "clock_alarm": [
+      0.85,
+      0.85,
+      true
+    ],
+    "clock_tick": [
+      0.75,
+      0.75,
+      true
+    ],
+    "coughing": [
+      0.5,
+      0.875,
+      true
+    ],
+    "cow": [
+      0.625,
+      0.8,
+      true
+    ],
+    "crackling_fire": [
+      0.8,
+      0.725,
+      true
+    ],
+    "crickets": [
+      0.775,
+      0.725,
+      true
+    ],
+    "crow": [
+      0.725,
+      0.95,
+      true
+    ],
+    "crying_baby": [
+      0.8,
+      0.75,
+      true
+    ],
+    "dog": [
+      0.65,
+      0.975,
+      true
+    ],
+    "door_wood_creaks": [
+      0.225,
+      0.15,
+      true
+    ],
+    "door_wood_knock": [
+      0.825,
+      0.875,
+      true
+    ],
+    "drinking_sipping": [
+      0.275,
+      0.05,
+      true
+    ],
+    "engine": [
+      0.35,
+      0.625,
+      true
+    ],
+    "fireworks": [
+      0.575,
+      0.975,
+      true
+    ],
+    "footsteps": [
+      0.575,
+      0.6,
+      true
+    ],
+    "frog": [
+      0.7,
+      0.85,
+      true
+    ],
+    "glass_breaking": [
+      0.8,
+      0.95,
+      true
+    ],
+    "hand_saw": [
+      0.85,
+      0.925,
+      true
+    ],
+    "helicopter": [
+      0.1,
+      0.55,
+      true
+    ],
+    "hen": [
+      0.675,
+      0.9,
+      true
+    ],
+    "keyboard_typing": [
+      0.775,
+      1.0,
+      true
+    ],
+    "laughing": [
+      0.25,
+      0.325,
+      true
+    ],
+    "mouse_click": [
+      0.55,
+      0.2,
+      true
+    ],
+    "pig": [
+      0.4,
+      0.85,
+      true
+    ],
+    "pouring_water": [
+      0.75,
+      0.45,
+      true
+    ],
+    "rain": [
+      0.6,
+      0.85,
+      true
+    ],
+    "rooster": [
+      0.9,
+      0.075,
+      true
+    ],
+    "sea_waves": [
+      0.75,
+      0.85,
+      true
+    ],
+    "sheep": [
+      0.55,
+      0.9,
+      true
+    ],
+    "siren": [
+      0.375,
+      0.9,
+      true
+    ],
+    "sneezing": [
+      0.8,
+      0.575,
+      true
+    ],
+    "snoring": [
+      0.8,
+      0.35,
+      true
+    ],
+    "speech": [
+      0.9775,
+      1.0,
+      true
+    ],
+    "thunderstorm": [
+      0.9,
+      0.925,
+      true
+    ],
+    "toilet_flush": [
+      0.875,
+      1.0,
+      true
+    ],
+    "train": [
+      0.575,
+      0.95,
+      true
+    ],
+    "vacuum_cleaner": [
+      0.5,
+      0.55,
+      true
+    ],
+    "washing_machine": [
+      0.5,
+      0.25,
+      true
+    ],
+    "water_drops": [
+      0.475,
+      0.425,
+      true
+    ],
+    "wind": [
+      0.425,
+      0.25,
+      true
+    ]
+  }
+}

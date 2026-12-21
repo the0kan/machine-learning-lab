@@ -1,0 +1,60 @@
+HearSafe • Educational sound library
+Unmodified excerpts from ESC-50 by Karol J. Piczak, CC BY-NC 3.0.
+https://github.com/karoldvl/ESC-50 • See ESC50.txt for original recording credits.
+Mini Speech Commands by Pete Warden, Google, CC BY 4.0
+https://storage.googleapis.com/download.tensorflow.org/data/mini_speech_commands.zip
+https://creativecommons.org/licenses/by/4.0/
+ONNX Runtime Web 1.20.1, Microsoft (ORT.txt)
+YAMNet, Google Research, ONNX conversion by Rostrum Studios (Apache.txt)
+https://huggingface.co/rostrumstudios/yamnet
+
+airplane — esc50/audio/1-11687-A-47.wav
+breathing — esc50/audio/1-18631-A-23.wav
+brushing_teeth — esc50/audio/1-17092-A-27.wav
+can_opening — esc50/audio/1-101404-A-34.wav
+car_horn — esc50/audio/1-17124-A-43.wav
+cat — esc50/audio/1-34094-A-5.wav
+chainsaw — esc50/audio/1-116765-A-41.wav
+chirping_birds — esc50/audio/1-100038-A-14.wav
+church_bells — esc50/audio/1-13571-A-46.wav
+clapping — esc50/audio/1-104089-A-22.wav
+clock_alarm — esc50/audio/1-13613-A-37.wav
+clock_tick — esc50/audio/1-21934-A-38.wav
+coughing — esc50/audio/1-19111-A-24.wav
+cow — esc50/audio/1-16568-A-3.wav
+crackling_fire — esc50/audio/1-17150-A-12.wav
+crickets — esc50/audio/1-57316-A-13.wav
+crow — esc50/audio/1-103298-A-9.wav
+crying_baby — esc50/audio/1-187207-A-20.wav
+dog — esc50/audio/1-100032-A-0.wav
+door_wood_creaks — esc50/audio/1-51805-A-33.wav
+door_wood_knock — esc50/audio/1-101336-A-30.wav
+drinking_sipping — esc50/audio/1-17295-A-29.wav
+engine — esc50/audio/1-18527-A-44.wav
+fireworks — esc50/audio/1-115545-A-48.wav
+footsteps — esc50/audio/1-155858-A-25.wav
+frog — esc50/audio/1-15689-A-4.wav
+glass_breaking — esc50/audio/1-20133-A-39.wav
+hand_saw — esc50/audio/1-18810-A-49.wav
+helicopter — esc50/audio/1-172649-A-40.wav
+hen — esc50/audio/1-18074-A-6.wav
+keyboard_typing — esc50/audio/1-137-A-32.wav
+laughing — esc50/audio/1-1791-A-26.wav
+mouse_click — esc50/audio/1-118206-A-31.wav
+pig — esc50/audio/1-208757-A-2.wav
+pouring_water — esc50/audio/1-118559-A-17.wav
+rain — esc50/audio/1-17367-A-10.wav
+rooster — esc50/audio/1-26806-A-1.wav
+sea_waves — esc50/audio/1-28135-A-11.wav
+sheep — esc50/audio/1-121951-A-8.wav
+siren — esc50/audio/1-31482-A-42.wav
+sneezing — esc50/audio/1-26143-A-21.wav
+snoring — esc50/audio/1-20545-A-28.wav
+speech — mini_speech_commands/mini_speech_commands/down/00f0204f_nohash_0.wav
+thunderstorm — esc50/audio/1-101296-A-19.wav
+toilet_flush — esc50/audio/1-20736-A-18.wav
+train — esc50/audio/1-119125-A-45.wav
+vacuum_cleaner — esc50/audio/1-100210-A-36.wav
+washing_machine — esc50/audio/1-21896-A-35.wav
+water_drops — esc50/audio/1-12653-A-15.wav
+wind — esc50/audio/1-137296-A-16.wav

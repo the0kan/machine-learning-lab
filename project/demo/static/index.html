@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7fa" />
+    <title>HearSafe · Sound analyzer</title>
+    <meta
+      name="description"
+      content="Record a sound or try one of 50 examples. Compare predictions from a compact CNN and YAMNet, and explore the spectrogram."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23354beb'/%3E%3Cpath d='M6 14v4m5-9v14m5-18v22m5-17v12m5-8v4' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/static/styles.css?v=20261212-8" />
+  </head>
+  <body>
+    <a class="skip-link" href="#workspace">Skip to sound input</a>
+    <header>
+      <nav>
+        <a class="brand" href="/" aria-label="HearSafe home"
+          ><svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M3 10V14M7 6V18M12 3V21M17 8V16M21 10V14" /></svg
+          >HearSafe</a
+        >
+        <button data-open="stream">◉ Live</button
+        ><button data-open="library">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M3 4H7V20H3ZM11 4V20M15 5L20 19" /></svg
+          >Sound library
+        </button>
+        <button data-open="help">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M9 9A3 3 0 1 1 14 11Q12 12 12 14M12 17H12.01"
+            /></svg
+          >How it works
+        </button>
+        <button data-open="stats">Analytics</button
+        ><button data-open="quiz">Sound quiz</button>
+        <button id="theme" aria-label="Toggle dark mode">☾</button
+        ><button id="present">⛶ Present</button>
+      </nav>
+    </header>
+    <main id="workspace">
+      <div class="intro">
+        <h1>Sound analyzer</h1>
+        <span
+          ><svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10M12 14V17" /></svg
+          >Processed locally</span
+        >
+      </div>
+      <section class="deck" aria-label="Sound analysis workspace">
+        <div class="screen">
+          <div class="readout">
+            <span id="input-state" aria-live="polite">Ready to record</span>
+            <i><b id="input-level-meter"></b></i>
+            <span id="recording-timer">00:00</span>
+          </div>
+          <canvas
+            id="waveform"
+            width="1600"
+            height="380"
+            aria-label="Audio waveform preview"
+          ></canvas>
+          <div id="ruler" aria-hidden="true"></div>
+        </div>
+        <div class="tools">
+          <select id="engine" aria-label="Analysis model">
+            <option value="true">CNN + YAMNet</option>
+            <option value="false">Compact CNN</option></select
+          ><button id="spatial">3D spectrum</button
+          ><button id="edit" hidden>Trim & clean</button
+          ><button data-open="compare">Compare</button>
+        </div>
+        <div class="transport">
+          <div class="record-control">
+            <button id="record-button" aria-label="Record with microphone">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M9 6A3 3 0 0 1 15 6V11A3 3 0 0 1 9 11ZM5 10V11A7 7 0 0 0 19 11V10M12 18V22"
+                /></svg
+              >Record sound
+            </button>
+            <button id="stop-button" hidden>■ Stop recording</button>
+          </div>
+          <label for="wav-file"
+            ><svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 16V3M6 9L12 3L18 9M4 15V20H20V15" /></svg
+            >Upload WAV<input id="wav-file" type="file" accept="audio/wav,.wav"
+          /></label>
+          <button id="analyze-button" disabled hidden>
+            Analyze this sound
+          </button>
+        </div>
+        <p id="waveform-label">
+          Record up to 5 seconds or drop a WAV file here (max 20 MB)
+        </p>
+        <div id="audio-preview" hidden>
+          <audio id="audio-player" controls></audio
+          ><button id="clear-button">Remove audio</button>
+        </div>
+        <div id="message" role="alert"></div>
+      </section>
+      <section id="samples">
+        <section class="row">
+          <h2>Try a sample</h2>
+          <button id="shuffle">Random sample ↝</button>
+        </section>
+        <div>
+          <button data-sample="dog">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path
+                d="M5 11Q1 13 3 16T8 17M9 10Q6 10 6 6T10 4L11 7Q11 10 9 10M15 10Q12 10 13 6T17 4Q20 9 15 10M18 15Q18 11 21 11T21 16Q18 18 18 15M7 17L10 13Q12 11 14 13L17 17Q19 22 13 20H11Q5 22 7 17Z"
+              /></svg
+            >Dog bark<svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M8 5L19 12L8 19Z" />
+            </svg></button
+          ><button data-sample="rain">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path
+                d="M6 14A4 4 0 0 1 6 6A6 6 0 0 1 17 8A3 3 0 1 1 18 14M10 12L8 16M15 12L13 16M6 19L5 21M11 19L10 21M16 19L15 21"
+              /></svg
+            >Rain<svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M8 5L19 12L8 19Z" />
+            </svg></button
+          ><button data-sample="bells">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path
+                d="M5 16Q7 14 7 9A5 5 0 0 1 17 9Q17 14 20 17H4ZM12 2V4M10 20Q12 23 14 20"
+              /></svg
+            >Church bells<svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M8 5L19 12L8 19Z" />
+            </svg></button
+          ><button data-sample="cough">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 10V14M7 6V18M12 3V21M17 8V16M21 10V14" /></svg
+            >Cough<svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M8 5L19 12L8 19Z" />
+            </svg>
+          </button>
+        </div>
+      </section>
+      <section id="result-empty" hidden></section>
+      <div class="result-content" id="result-content" hidden aria-live="polite">
+        <p id="source-name"></p>
+        <div class="decision-row">
+          <div>
+            <p class="measure-label">Decision</p>
+            <h3 id="result-label">—</h3>
+            <p id="result-detail">—</p>
+          </div>
+          <span class="decision-badge" id="decision-badge">Accepted</span>
+        </div>
+        <div class="confidence-block">
+          <div class="confidence-copy">
+            <span>Match score</span><strong id="confidence">—</strong>
+          </div>
+          <div class="confidence-track" aria-hidden="true">
+            <i id="confidence-meter"></i><b id="threshold-marker"></b>
+          </div>
+          <p>Decision threshold: <span id="threshold">—</span></p>
+        </div>
+        <section class="top-predictions" aria-labelledby="top-title">
+          <h3 id="top-title">Closest matches</h3>
+          <ol id="top-predictions"></ol>
+        </section>
+        <div id="model-pair" hidden></div>
+        <p id="events"></p>
+        <div class="tools">
+          <button id="pin">Pin for comparison</button
+          ><button id="pdf">Save PDF</button
+          ><button id="correct">✓ Correct</button
+          ><button id="wrong">× Incorrect</button>
+        </div>
+        <p id="feedback" aria-live="polite"></p>
+        <dl class="result-details">
+          <div>
+            <dt>Raw prediction</dt>
+            <dd id="raw-prediction">—</dd>
+          </div>
+          <div>
+            <dt>CNN time</dt>
+            <dd id="latency">—</dd>
+          </div>
+          <div>
+            <dt>Model</dt>
+            <dd id="model-name">—</dd>
+          </div>
+          <div>
+            <dt>CNN training data</dt>
+            <dd id="training-scope">—</dd>
+          </div>
+          <div>
+            <dt>1 − match score</dt>
+            <dd id="unknown-score">—</dd>
+          </div>
+          <div>
+            <dt>Analyzed duration</dt>
+            <dd id="analyzed-duration">—</dd>
+          </div>
+        </dl>
+      </div>
+
+      <section
+        class="analysis-evidence"
+        id="analysis-evidence"
+        hidden
+        aria-labelledby="evidence-title"
+      >
+        <div class="evidence-heading">
+          <div>
+            <p class="step">Evidence</p>
+            <h2 id="evidence-title">Sound details</h2>
+          </div>
+          <p>
+            Diagnostic views help inspect a result; they do not prove why the
+            model decided.
+          </p>
+        </div>
+        <div class="evidence-grid">
+          <section aria-labelledby="spectrogram-title">
+            <h3 id="spectrogram-title">Log-Mel spectrogram</h3>
+            <canvas
+              id="spectrogram"
+              width="864"
+              height="256"
+              aria-label="Log-Mel spectrogram"
+            ></canvas>
+            <p id="spectrogram-note"></p>
+          </section>
+          <section aria-labelledby="timeline-title">
+            <h3 id="timeline-title">Sound timeline</h3>
+            <ol id="timeline"></ol>
+          </section>
+        </div>
+      </section>
+      <section id="recent" hidden>
+        <div class="row">
+          <h2>Session history</h2>
+          <button id="export">CSV ↓</button><button id="forget">Clear</button>
+        </div>
+        <p>Last 10 analyses · No audio saved · Clears on refresh</p>
+        <ol></ol>
+      </section>
+      <section class="extras">
+        <article>
+          <div class="row">
+            <h2>Model comparison</h2>
+            <button data-open="study">View study ↗</button>
+          </div>
+          <p>Classification accuracy · 2,360 clips</p>
+          <div class="comparison">
+            Compact CNN <meter value="68.26" max="100"></meter>68.26%
+          </div>
+          <div class="comparison">
+            CNN + YAMNet <meter value="74.62" max="100"></meter>74.62%
+          </div>
+        </article>
+        <article>
+          <div class="row">
+            <h2>Recording tips</h2>
+            <button id="next-tip">Next →</button>
+          </div>
+          <p id="tip-count">01 / 04</p>
+          <strong id="tip" aria-live="polite"></strong>
+        </article>
+      </section>
+    </main>
+    <dialog id="stream">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Live detection</h2>
+      <p>
+        Uses the analyzer model. Updates every 2 seconds until stopped or the
+        tab is hidden.
+      </p>
+      <canvas id="scope" width="800" height="300"></canvas>
+      <h3 id="now" aria-live="polite">Microphone off</h3>
+      <button class="action" id="listen">Start listening</button>
+    </dialog>
+    <dialog id="stats">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Recall by sound</h2>
+      <p>Five-fold predictions · Compact CNN and hybrid</p>
+      <select id="sort">
+        <option>Largest gain</option>
+        <option>Largest loss</option>
+        <option>Alphabetical</option>
+      </select>
+      <div id="charts"></div>
+    </dialog>
+    <dialog id="quiz">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Beat the model</h2>
+      <p>
+        Guess the recording before seeing the prediction. These examples come
+        from the training set.
+      </p>
+      <button class="action" id="round">New round</button
+      ><audio controls id="mystery"></audio>
+      <div id="answers"></div>
+      <p id="outcome" aria-live="polite"></p>
+      <strong id="points">You 0 · Model 0</strong>
+    </dialog>
+    <dialog id="trim">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Trim & clean</h2>
+      <p>
+        Choose the first and last second to keep. The original file stays on
+        your device.
+      </p>
+      <form id="cut">
+        <label
+          >Start (s)<input
+            type="number"
+            step="any"
+            min="0"
+            required
+            id="from" /></label
+        ><label
+          >End (s)<input
+            type="number"
+            step="any"
+            min="0"
+            required
+            id="to" /></label
+        ><label
+          ><input id="filter" type="checkbox" />Reduce low rumble (100 Hz
+          high-pass)</label
+        ><button class="action">Apply to preview</button>
+      </form>
+      <p id="cutError" role="alert"></p>
+    </dialog>
+    <dialog id="compare">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Compare sounds</h2>
+      <p>
+        Analyze a recording and pin it. Then analyze another clip and open
+        Compare. Only the results are kept.
+      </p>
+      <div id="pair"></div>
+      <button id="unpin">Clear pinned result</button>
+    </dialog>
+    <dialog id="study">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Model comparison</h2>
+      <p>
+        Five-fold evaluation on 1,960 ESC-50 clips and 400 Mini Speech Commands
+        recordings. Accuracy counts the first prediction before low-score
+        rejection.
+      </p>
+      <p>
+        The hybrid adds peak YAMNet scores with bonuses for four sound classes.
+        Cough recall rose from 50% to 87.5%, while sneeze recall fell from 80%
+        to 57.5%.
+      </p>
+      <p>
+        These results describe the dataset. Microphones, rooms and background
+        noise can change the outcome.
+      </p>
+    </dialog>
+    <dialog id="library">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Sound library</h2>
+      <p>50 sound classes · Select a recording to load and play it</p>
+      <input
+        type="search"
+        placeholder="Search sounds"
+        aria-label="Search sounds"
+      />
+      <ul></ul>
+      <p hidden id="none">No matching sounds</p>
+    </dialog>
+    <dialog id="help">
+      <button class="close" aria-label="Close">×</button>
+      <h2>How it works</h2>
+      <div id="steps">
+        <button>Waveform</button><button>Log-Mel</button
+        ><button>Prediction</button>
+      </div>
+      <canvas id="lesson" width="720" height="210"></canvas>
+      <p id="explain"></p>
+      <p>
+        Record a single sound for up to five seconds, upload a WAV, or select a
+        sample from ESC-50. Samples are training examples for demonstration.
+      </p>
+      <p>
+        Play the clip back, then select Analyze this sound. Longer files are
+        analyzed in overlapping windows for the first minute.
+      </p>
+      <p>
+        HearSafe compares 50 classes locally. Scores can include adjusted
+        AudioSet evidence and are not probabilities. Background noise and
+        overlapping sounds can confuse the model.
+      </p>
+    </dialog>
+    <footer>
+      <span>HearSafe &nbsp; / &nbsp; Okan Ozkan</span>Educational prototype ·
+      Not for emergency use
+    </footer>
+    <script src="/static/app.js?v=20261212-8" defer></script>
+    <script src="/static/studio.js?v=8" defer></script>
+  </body>
+</html>

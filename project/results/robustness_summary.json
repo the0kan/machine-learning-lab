@@ -1,0 +1,37 @@
+{
+  "caveat": "These deterministic synthetic perturbations probe sensitivity but do not replace evaluation on independently recorded real-world audio.",
+  "conditions": {
+    "clean": {
+      "accuracy": 0.6826271186440678,
+      "coverage": 0.5033898305084745,
+      "macro_f1": 0.6149483771153589,
+      "selective_accuracy": 0.8892670229982056
+    },
+    "noise_10db": {
+      "accuracy": 0.23389830508474577,
+      "coverage": 0.4351694915254237,
+      "macro_f1": 0.22253397654089943,
+      "selective_accuracy": 0.3464280522561253
+    },
+    "noise_20db": {
+      "accuracy": 0.4533898305084746,
+      "coverage": 0.4322033898305085,
+      "macro_f1": 0.4110335416518538,
+      "selective_accuracy": 0.6626321004561493
+    },
+    "quiet_25_percent": {
+      "accuracy": 0.6830508474576271,
+      "coverage": 0.5220338983050847,
+      "macro_f1": 0.6135086454340796,
+      "selective_accuracy": 0.886716568212106
+    },
+    "time_shift_500ms": {
+      "accuracy": 0.4991525423728813,
+      "coverage": 0.3220338983050847,
+      "macro_f1": 0.42703713636804874,
+      "selective_accuracy": 0.7897573366155938
+    }
+  },
+  "confidence_threshold": 0.5718790292739868,
+  "evaluation": "five-fold out-of-fold FP32 checkpoints"
+}
